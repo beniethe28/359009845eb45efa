@@ -1,0 +1,8 @@
+Video URL:
+https://beniethe28.github.io/player/?list=https://raw.githubusercontent.com/beniethe28/359009845eb45efa/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://beniethe28.github.io/player/?list=https://raw.githubusercontent.com/beniethe28/359009845eb45efa/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Subtitle 1): https://user-images.lasyhost.tech/subtitles/1bff8be9e65a4db8c58efca3e9b0f046.srt
